@@ -1,5 +1,7 @@
-* [Arma Reforger Mission Editor Tutorial Part 1 of 2 | Creating a Singleplayer Scenario/Mission](https://www.youtube.com/watch?v=2BM7stNyaNk&ab_channel=SneakyAzWhat)
-* [TUTORIAL Arma Reforged : Enfusion WorkBench (IMPORT 3D+TEXTURES)](https://www.youtube.com/watch?v=90xOjh-7CyE&ab_channel=skyrix)
-* https://github.com/BohemiaInteractive/Arma-Reforger-Samples/
-* https://github.com/Herbiie/ArmAReforgerMissionMakingGuide/wiki/
-* https://github.com/exocs/Reforger-Sample-Coop
+* [ES syntax](https://community.bistudio.com/wiki/DayZ:Enforce_Script_Syntax)
+* [Arma Reforger wiki](https://community.bistudio.com/wiki/Category:Arma_Reforger)
+* [Tutorial: Enfusion WorkBench (IMPORT 3D+TEXTURES)](https://www.youtube.com/watch?v=90xOjh-7CyE)
+* [Tutorial: Creating a Singleplayer Scenario/Mission](https://www.youtube.com/watch?v=2BM7stNyaNk)
+* [Mission making guide](https://github.com/Herbiie/ArmAReforgerMissionMakingGuide/wiki/)
+* [Mission example](https://github.com/exocs/Reforger-Sample-Coop)
+* [Official mod examples](https://github.com/BohemiaInteractive/Arma-Reforger-Samples/)
