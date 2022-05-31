@@ -5,3 +5,4 @@
 * [Mission making guide](https://github.com/Herbiie/ArmAReforgerMissionMakingGuide/wiki/)
 * [Mission example](https://github.com/exocs/Reforger-Sample-Coop)
 * [Official mod examples](https://github.com/BohemiaInteractive/Arma-Reforger-Samples/)
+* [Everon Life (Community Life Open Source)](https://github.com/EveronLife/EveronLife)
